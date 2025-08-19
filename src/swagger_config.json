@@ -1,0 +1,31 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "Hệ thống quản lý phòng khám",
+    "description": "Tài liệu API cho hệ thống quản lý phòng khám nha khoa.",
+    "version": "1.0.0"
+  },
+  "host": "localhost:5000",
+  "basePath": "/",
+  "schemes": ["http"],
+  "tags": [
+    {
+      "name": "Auth & User",
+      "description": "Đăng ký, đăng nhập và quản lý người dùng"
+    },
+    {
+      "name": "Clinic & Service",
+      "description": "Quản lý phòng khám và dịch vụ"
+    },
+    {
+      "name": "Dentist & Appointment",
+      "description": "Quản lý nha sĩ, lịch hẹn và kết quả khám"
+    },
+    {
+      "name": "Chat",
+      "description": "Nhắn tin giữa khách hàng và nha sĩ"
+    }
+  ],
+  "paths": {},
+  "definitions": {}
+}
